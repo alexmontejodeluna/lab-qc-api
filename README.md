@@ -4,7 +4,7 @@ A FastAPI service for deciding which laboratory batches need review. It harmoniz
 
 **60-day synthetic demo** · 1,038 readings received · 1,020 stored · 6 duplicates · 12 quarantined. Of 60 batches, 50 were approved, 8 held for review, and 2 rejected.
 
-[Run the demo locally](#quickstart) · [See the clean-install verification on GitHub Actions](https://github.com/xx636xx/lab-qc-api/actions/runs/45477826366)
+[Run the demo locally](#quickstart) · [See the clean-install verification on GitHub Actions](https://github.com/alexmontejodeluna/lab-qc-api/actions/runs/45477826366)
 
 ![Lab QC API Overview — Shewhart Control Chart, Quarantine Breakdown & Batch Release Verdicts](assets/qc_api_overview.png)
 
@@ -13,7 +13,7 @@ A FastAPI service for deciding which laboratory batches need review. It harmoniz
 ## Quickstart
 
 ```bash
-git clone https://github.com/xx636xx/lab-qc-api.git
+git clone https://github.com/alexmontejodeluna/lab-qc-api.git
 cd lab-qc-api
 
 python -m venv .venv
